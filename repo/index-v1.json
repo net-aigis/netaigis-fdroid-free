@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796413052000,
+    "timestamp": 1796413710000,
     "version": 20002,
     "name": "NetAigis Free",
     "icon": "icon.png",
@@ -20,13 +20,13 @@
       "suggestedVersionCode": "10000",
       "issueTracker": "https://github.com/net-aigis/NetAigis-KeySafe/issues",
       "license": "GPL-3.0-or-later",
-      "name": "NetAigis KeySafe Libre",
+      "name": "NetAigis KeySafe",
       "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
-      "summary": "Free Libre password manager (GitHub Releases)",
-      "webSite": "https://net-aigis.de/",
-      "added": 1796413051000,
+      "summary": "KeePassDX-Fork f\u00fcr Android (GitHub Free)",
+      "webSite": "https://net-aigis.de/keysafe.html",
+      "added": 1796413709000,
       "packageName": "de.netaigis.keysafe.libre",
-      "lastUpdated": 1796413051000
+      "lastUpdated": 1796413709000
     },
     {
       "authorName": "NetAigis",
@@ -38,17 +38,17 @@
       "license": "Apache-2.0",
       "name": "NetAigis OTP",
       "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
-      "summary": "Free OTP authenticator (GitHub Releases, FLOSS mainline)",
+      "summary": "Free OTP authenticator (GitHub Releases)",
       "webSite": "https://net-aigis.de/otp.html",
-      "added": 1796413052000,
+      "added": 1796413710000,
       "packageName": "de.wittmer.app.otp",
-      "lastUpdated": 1796413052000
+      "lastUpdated": 1796413710000
     }
   ],
   "packages": {
     "de.netaigis.keysafe.libre": [
       {
-        "added": 1796413051000,
+        "added": 1796413709000,
         "apkName": "NetAigis-KeySafe-libre-1.0.0.apk",
         "hash": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
         "hashType": "sha256",
@@ -112,7 +112,7 @@
     ],
     "de.wittmer.app.otp": [
       {
-        "added": 1796413052000,
+        "added": 1796413710000,
         "apkName": "netaigis-otp-4.1.2.apk",
         "hash": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
         "hashType": "sha256",

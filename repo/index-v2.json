@@ -14,7 +14,7 @@
       }
     },
     "address": "http://192.168.178.52:18090/free/repo",
-    "timestamp": 1796413052000,
+    "timestamp": 1796413710000,
     "categories": {
       "Security": {
         "name": {
@@ -26,27 +26,27 @@
   "packages": {
     "de.netaigis.keysafe.libre": {
       "metadata": {
-        "added": 1796413051000,
+        "added": 1796413709000,
         "categories": [
           "Security"
         ],
         "issueTracker": "https://github.com/net-aigis/NetAigis-KeySafe/issues",
-        "lastUpdated": 1796413051000,
+        "lastUpdated": 1796413709000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
-        "webSite": "https://net-aigis.de/",
+        "webSite": "https://net-aigis.de/keysafe.html",
         "authorName": "NetAigis",
         "name": {
-          "en-US": "NetAigis KeySafe Libre"
+          "en-US": "NetAigis KeySafe"
         },
         "summary": {
-          "en-US": "Free Libre password manager (GitHub Releases)"
+          "en-US": "KeePassDX-Fork für Android (GitHub Free)"
         },
         "preferredSigner": "d9de67cdbca6488e6b47c3e3354aa78a2a9fe5d23c19c915f4f5635b8c02eccd"
       },
       "versions": {
         "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243": {
-          "added": 1796413051000,
+          "added": 1796413709000,
           "file": {
             "name": "/NetAigis-KeySafe-libre-1.0.0.apk",
             "sha256": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
@@ -108,12 +108,12 @@
     },
     "de.wittmer.app.otp": {
       "metadata": {
-        "added": 1796413052000,
+        "added": 1796413710000,
         "categories": [
           "Security"
         ],
         "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
-        "lastUpdated": 1796413052000,
+        "lastUpdated": 1796413710000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
         "webSite": "https://net-aigis.de/otp.html",
@@ -122,13 +122,13 @@
           "en-US": "NetAigis OTP"
         },
         "summary": {
-          "en-US": "Free OTP authenticator (GitHub Releases, FLOSS mainline)"
+          "en-US": "Free OTP authenticator (GitHub Releases)"
         },
         "preferredSigner": "6168682c64915d11cc1e65bdfafcd0168818c9ceb1a8092b43ebb4a5e6b7fb5a"
       },
       "versions": {
         "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e": {
-          "added": 1796413052000,
+          "added": 1796413710000,
           "file": {
             "name": "/netaigis-otp-4.1.2.apk",
             "sha256": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
