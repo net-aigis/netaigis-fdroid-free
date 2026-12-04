@@ -1,0 +1,86 @@
+{
+  "repo": {
+    "timestamp": 1796409381000,
+    "version": 20002,
+    "name": "NetAigis Free",
+    "icon": "icon.png",
+    "address": "http://192.168.178.52:18090/free/repo",
+    "description": "Free NetAigis apps (GitHub Releases; LAN mirror on DS)."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "NetAigis",
+      "categories": [
+        "Security"
+      ],
+      "suggestedVersionCode": "33",
+      "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
+      "license": "Apache-2.0",
+      "name": "NetAigis OTP (Free)",
+      "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
+      "summary": "Free OTP authenticator (GitHub Releases)",
+      "webSite": "https://net-aigis.de/otp.html",
+      "added": 1796409381000,
+      "packageName": "de.wittmer.app.otp",
+      "lastUpdated": 1796409381000
+    }
+  ],
+  "packages": {
+    "de.wittmer.app.otp": [
+      {
+        "added": 1796409381000,
+        "apkName": "netaigis-otp-4.1.2.apk",
+        "hash": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "de.wittmer.app.otp",
+        "sig": "3a8861ddf8a9a252bcc8dd512b8683ae",
+        "signer": "6168682c64915d11cc1e65bdfafcd0168818c9ceb1a8092b43ebb4a5e6b7fb5a",
+        "size": 29222092,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "de.wittmer.app.otp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ]
+        ],
+        "versionCode": 33,
+        "versionName": "4.1.2"
+      }
+    ]
+  }
+}

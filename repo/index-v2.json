@@ -1,0 +1,101 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "NetAigis Free"
+    },
+    "description": {
+      "en-US": "Free NetAigis apps (GitHub Releases; LAN mirror on DS)."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "40be6e5e87027e6167af4674493e1568acdd9be430c9738f73512701f3f55039",
+        "size": 692
+      }
+    },
+    "address": "http://192.168.178.52:18090/free/repo",
+    "timestamp": 1796409381000,
+    "categories": {
+      "Security": {
+        "name": {
+          "en-US": "Security"
+        }
+      }
+    }
+  },
+  "packages": {
+    "de.wittmer.app.otp": {
+      "metadata": {
+        "added": 1796409381000,
+        "categories": [
+          "Security"
+        ],
+        "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
+        "lastUpdated": 1796409381000,
+        "license": "Apache-2.0",
+        "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
+        "webSite": "https://net-aigis.de/otp.html",
+        "authorName": "NetAigis",
+        "name": {
+          "en-US": "NetAigis OTP (Free)"
+        },
+        "summary": {
+          "en-US": "Free OTP authenticator (GitHub Releases)"
+        },
+        "preferredSigner": "6168682c64915d11cc1e65bdfafcd0168818c9ceb1a8092b43ebb4a5e6b7fb5a"
+      },
+      "versions": {
+        "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e": {
+          "added": 1796409381000,
+          "file": {
+            "name": "/netaigis-otp-4.1.2.apk",
+            "sha256": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
+            "size": 29222092
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "4.1.2",
+            "versionCode": 33,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6168682c64915d11cc1e65bdfafcd0168818c9ceb1a8092b43ebb4a5e6b7fb5a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "de.wittmer.app.otp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
