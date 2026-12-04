@@ -14,7 +14,7 @@
       }
     },
     "address": "http://192.168.178.52:18090/free/repo",
-    "timestamp": 1796409381000,
+    "timestamp": 1796413052000,
     "categories": {
       "Security": {
         "name": {
@@ -24,29 +24,111 @@
     }
   },
   "packages": {
+    "de.netaigis.keysafe.libre": {
+      "metadata": {
+        "added": 1796413051000,
+        "categories": [
+          "Security"
+        ],
+        "issueTracker": "https://github.com/net-aigis/NetAigis-KeySafe/issues",
+        "lastUpdated": 1796413051000,
+        "license": "GPL-3.0-or-later",
+        "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
+        "webSite": "https://net-aigis.de/",
+        "authorName": "NetAigis",
+        "name": {
+          "en-US": "NetAigis KeySafe Libre"
+        },
+        "summary": {
+          "en-US": "Free Libre password manager (GitHub Releases)"
+        },
+        "preferredSigner": "d9de67cdbca6488e6b47c3e3354aa78a2a9fe5d23c19c915f4f5635b8c02eccd"
+      },
+      "versions": {
+        "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243": {
+          "added": 1796413051000,
+          "file": {
+            "name": "/NetAigis-KeySafe-libre-1.0.0.apk",
+            "sha256": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
+            "size": 16749996
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.0",
+            "versionCode": 10000,
+            "usesSdk": {
+              "minSdkVersion": 19,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d9de67cdbca6488e6b47c3e3354aa78a2a9fe5d23c19c915f4f5635b8c02eccd"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "de.netaigis.keysafe.libre.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
     "de.wittmer.app.otp": {
       "metadata": {
-        "added": 1796409381000,
+        "added": 1796413052000,
         "categories": [
           "Security"
         ],
         "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
-        "lastUpdated": 1796409381000,
+        "lastUpdated": 1796413052000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
         "webSite": "https://net-aigis.de/otp.html",
         "authorName": "NetAigis",
         "name": {
-          "en-US": "NetAigis OTP (Free)"
+          "en-US": "NetAigis OTP"
         },
         "summary": {
-          "en-US": "Free OTP authenticator (GitHub Releases)"
+          "en-US": "Free OTP authenticator (GitHub Releases, FLOSS mainline)"
         },
         "preferredSigner": "6168682c64915d11cc1e65bdfafcd0168818c9ceb1a8092b43ebb4a5e6b7fb5a"
       },
       "versions": {
         "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e": {
-          "added": 1796409381000,
+          "added": 1796413052000,
           "file": {
             "name": "/netaigis-otp-4.1.2.apk",
             "sha256": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",

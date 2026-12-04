@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796409381000,
+    "timestamp": 1796413052000,
     "version": 20002,
     "name": "NetAigis Free",
     "icon": "icon.png",
@@ -17,22 +17,102 @@
       "categories": [
         "Security"
       ],
+      "suggestedVersionCode": "10000",
+      "issueTracker": "https://github.com/net-aigis/NetAigis-KeySafe/issues",
+      "license": "GPL-3.0-or-later",
+      "name": "NetAigis KeySafe Libre",
+      "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
+      "summary": "Free Libre password manager (GitHub Releases)",
+      "webSite": "https://net-aigis.de/",
+      "added": 1796413051000,
+      "packageName": "de.netaigis.keysafe.libre",
+      "lastUpdated": 1796413051000
+    },
+    {
+      "authorName": "NetAigis",
+      "categories": [
+        "Security"
+      ],
       "suggestedVersionCode": "33",
       "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
       "license": "Apache-2.0",
-      "name": "NetAigis OTP (Free)",
+      "name": "NetAigis OTP",
       "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
-      "summary": "Free OTP authenticator (GitHub Releases)",
+      "summary": "Free OTP authenticator (GitHub Releases, FLOSS mainline)",
       "webSite": "https://net-aigis.de/otp.html",
-      "added": 1796409381000,
+      "added": 1796413052000,
       "packageName": "de.wittmer.app.otp",
-      "lastUpdated": 1796409381000
+      "lastUpdated": 1796413052000
     }
   ],
   "packages": {
+    "de.netaigis.keysafe.libre": [
+      {
+        "added": 1796413051000,
+        "apkName": "NetAigis-KeySafe-libre-1.0.0.apk",
+        "hash": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
+        "hashType": "sha256",
+        "minSdkVersion": 19,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "de.netaigis.keysafe.libre",
+        "sig": "9a926c3f9e097d3f1be3a86b34e97229",
+        "signer": "d9de67cdbca6488e6b47c3e3354aa78a2a9fe5d23c19c915f4f5635b8c02eccd",
+        "size": 16749996,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "de.netaigis.keysafe.libre.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 10000,
+        "versionName": "1.0.0"
+      }
+    ],
     "de.wittmer.app.otp": [
       {
-        "added": 1796409381000,
+        "added": 1796413052000,
         "apkName": "netaigis-otp-4.1.2.apk",
         "hash": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
         "hashType": "sha256",

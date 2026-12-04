@@ -2,6 +2,7 @@
 
 Public Free-channel index for the NetAigis Store client.
 
-- Client repo URL: `https://net-aigis.github.io/netaigis-fdroid-free/repo`
-- Apps are imported from GitHub Releases (checksum-verified, never re-signed) and indexed here.
-- Pro/commercial apps are not published in this repository.
+- Client repo URL: `https://raw.githubusercontent.com/net-aigis/netaigis-fdroid-free/main/repo`
+- Apps imported from GitHub Releases (checksum-verified, never re-signed).
+- Current Free apps: NetAigis OTP, NetAigis KeySafe Libre.
+- Pro/commercial apps are not published here.
