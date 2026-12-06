@@ -1,11 +1,11 @@
 {
   "repo": {
-    "timestamp": 1796413710000,
+    "timestamp": 1796572649000,
     "version": 20002,
     "name": "NetAigis Free",
     "icon": "icon.png",
-    "address": "http://192.168.178.52:18090/free/repo",
-    "description": "Free NetAigis apps (GitHub Releases; LAN mirror on DS)."
+    "address": "https://raw.githubusercontent.com/net-aigis/netaigis-fdroid-free/main/repo",
+    "description": "Free NetAigis apps and updates directly from GitHub."
   },
   "requests": {
     "install": [],
@@ -24,9 +24,9 @@
       "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
       "summary": "KeePassDX-Fork f\u00fcr Android (GitHub Free)",
       "webSite": "https://net-aigis.de/keysafe.html",
-      "added": 1796413709000,
+      "added": 1796572647000,
       "packageName": "de.netaigis.keysafe.libre",
-      "lastUpdated": 1796413709000
+      "lastUpdated": 1796572647000
     },
     {
       "authorName": "NetAigis",
@@ -40,15 +40,15 @@
       "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
       "summary": "Free OTP authenticator (GitHub Releases)",
       "webSite": "https://net-aigis.de/otp.html",
-      "added": 1796413710000,
+      "added": 1796572649000,
       "packageName": "de.wittmer.app.otp",
-      "lastUpdated": 1796413710000
+      "lastUpdated": 1796572649000
     }
   ],
   "packages": {
     "de.netaigis.keysafe.libre": [
       {
-        "added": 1796413709000,
+        "added": 1796572647000,
         "apkName": "NetAigis-KeySafe-libre-1.0.0.apk",
         "hash": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
         "hashType": "sha256",
@@ -112,7 +112,7 @@
     ],
     "de.wittmer.app.otp": [
       {
-        "added": 1796413710000,
+        "added": 1796572649000,
         "apkName": "netaigis-otp-4.1.2.apk",
         "hash": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
         "hashType": "sha256",

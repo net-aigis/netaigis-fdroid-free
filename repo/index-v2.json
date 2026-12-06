@@ -4,17 +4,17 @@
       "en-US": "NetAigis Free"
     },
     "description": {
-      "en-US": "Free NetAigis apps (GitHub Releases; LAN mirror on DS)."
+      "en-US": "Free NetAigis apps and updates directly from GitHub."
     },
     "icon": {
       "en-US": {
         "name": "/icons/icon.png",
-        "sha256": "40be6e5e87027e6167af4674493e1568acdd9be430c9738f73512701f3f55039",
-        "size": 692
+        "sha256": "32824b406267a41a360b4b7771d13344a7884ff4cc065d6863b51da9c6301469",
+        "size": 913
       }
     },
-    "address": "http://192.168.178.52:18090/free/repo",
-    "timestamp": 1796413710000,
+    "address": "https://raw.githubusercontent.com/net-aigis/netaigis-fdroid-free/main/repo",
+    "timestamp": 1796572649000,
     "categories": {
       "Security": {
         "name": {
@@ -26,12 +26,12 @@
   "packages": {
     "de.netaigis.keysafe.libre": {
       "metadata": {
-        "added": 1796413709000,
+        "added": 1796572647000,
         "categories": [
           "Security"
         ],
         "issueTracker": "https://github.com/net-aigis/NetAigis-KeySafe/issues",
-        "lastUpdated": 1796413709000,
+        "lastUpdated": 1796572647000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/net-aigis/NetAigis-KeySafe",
         "webSite": "https://net-aigis.de/keysafe.html",
@@ -46,7 +46,7 @@
       },
       "versions": {
         "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243": {
-          "added": 1796413709000,
+          "added": 1796572647000,
           "file": {
             "name": "/NetAigis-KeySafe-libre-1.0.0.apk",
             "sha256": "3e7fed3b16ba16ee99b4a3d8c8faf1a1f5c5357084209643670dd41dd8aa5243",
@@ -108,12 +108,12 @@
     },
     "de.wittmer.app.otp": {
       "metadata": {
-        "added": 1796413710000,
+        "added": 1796572649000,
         "categories": [
           "Security"
         ],
         "issueTracker": "https://github.com/net-aigis/NetAigis-OTP/issues",
-        "lastUpdated": 1796413710000,
+        "lastUpdated": 1796572649000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/net-aigis/NetAigis-OTP",
         "webSite": "https://net-aigis.de/otp.html",
@@ -128,7 +128,7 @@
       },
       "versions": {
         "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e": {
-          "added": 1796413710000,
+          "added": 1796572649000,
           "file": {
             "name": "/netaigis-otp-4.1.2.apk",
             "sha256": "e698411dd519c71112e11cd367d7f4e47aa9990bc9f4e34cbd80a397a78e7b7e",
